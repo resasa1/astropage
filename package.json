@@ -1,0 +1,22 @@
+{
+  "name": "daily-study",
+  "type": "module",
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "paraglide-js compile --project ./project.inlang --outdir ./src/paraglide --emit-ts-declarations && astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "check:i18n": "inlang check --project ./project.inlang"
+  },
+  "dependencies": {
+    "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "@inlang/cli": "^3.8.0",
+    "@inlang/paraglide-js": "^3.5.0"
+  }
+}

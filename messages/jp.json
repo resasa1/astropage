@@ -1,0 +1,5 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "example_message": "こんいちわせかい和世界　{username}",
+  "hello_world": "こんいちわせかい和世界!　わたし わ　レサさです learn ruby on rails"
+}

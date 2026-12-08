@@ -1,0 +1,5 @@
+{
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "example_message": "Hallo Dunia{username}",
+  "hello_world": "Halo dunia! Nama saya resasa, sedang belajar ruby on rails."
+}
